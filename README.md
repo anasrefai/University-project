@@ -1,21 +1,17 @@
-# Intelligent Hospitality Analytics
+# intelligent hospitality analytics
 
-A university Machine Learning project developed for the Machine Learning course in Jordan University of Science and Technology , under the supervision of Dr. Mostafa Z. Ali.
+a university machine Learning project developed for the machine Learning course in jordan university of science and technology , under the supervision of Dr. Mostafa Z. Ali.
 
-This project focuses on analyzing hotel booking data to uncover booking patterns, cancellation behavior, and pricing trends (ADR)
+this project focuses on analyzing hotel booking data to uncover booking patterns, cancellation behavior and pricing trends 
 
-Project Website & Task Breakdown
+project website & task breakdown
 
-Alongside our Jupyter Notebook implementation, we built a dedicated project website that documents:
-- How the workload and responsibilities were divided among the team members.
-- What each team member specifically worked on and implemented.
-- Key concepts, findings, and insights each member gained throughout the project.
-
+alongside our jupyter notebook implementation, we built a dedicated project website that documents:
+- How the workload and responsibilities were divided among the team members
+- What each team member specificaly worked on and implemented
 - Project Website: [https://claude.ai/artifact/LiRFFuoksbYwrLpzWeqNvA]
 
-
- Team Members :
-
-- Mohammad Obeidat
-- Anas Alrefai
-- Hussein Al Gazo
+ team members :
+- Mohammad obeidat
+- Anas alrefai
+- Hussein alghazo
