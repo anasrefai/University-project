@@ -1,6 +1,6 @@
 # intelligent hospitality analytics
 
-a university machine Learning project developed for the machine Learning course in jordan university of science and technology , under the supervision of Dr. Mostafa Z. Ali.
+a university machine Learning project developed for the machine Learning course in jordan university of science and technology , under the supervision of Dr. Mostafa Z. Ali
 
 this project focuses on analyzing hotel booking data to uncover booking patterns, cancellation behavior and pricing trends 
 
